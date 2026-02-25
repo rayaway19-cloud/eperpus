@@ -52,7 +52,7 @@ if (!isset($_SESSION["user"])) {
 
             <!-- Nav Item - Dashboard -->
             <li class="nav-item active">
-                <a class="nav-link" href="index.html">
+                <a class="nav-link" href="index.php">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
                     <span>Dashboard</span></a>
             </li>
@@ -115,7 +115,7 @@ if (!isset($_SESSION["user"])) {
 
 
         <li class="nav-item">
-            <a class="nav-link collapsed" onclick="return confirm('Yakin mau logout?')" href="logOut.php">
+            <a class="nav-link collapsed" onclick="return confirm('Yakin mau logout?')" href="logout.php">
                 <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
                 <span>Log Out</span>
             </a>
@@ -130,7 +130,7 @@ if (!isset($_SESSION["user"])) {
 
 
 
-        <!-- Divider -->
+    <!-- Divider -->
         <!-- <hr class="sidebar-divider d-none d-md-block"> -->
 
         <!-- Sidebar Toggler (Sidebar) -->
@@ -526,7 +526,7 @@ if (!isset($_SESSION["user"])) {
                     <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
                     <div class="modal-footer">
                         <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
-                        <a class="btn btn-primary" href="login.html">Logout</a>
+                        <a class="btn btn-primary" href="login.php">Logout</a>
                     </div>
                 </div>
             </div>

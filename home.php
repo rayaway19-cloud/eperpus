@@ -133,7 +133,7 @@
                             <tr>
                                 <td width="150"><strong>Nama</strong></td>
                                 <td width="1">:</td>
-                                <td width="200"><?= $_SESSION['user']['nama']; ?></td>
+                                <td width="200"><?= $_SESSION['user']['username']; ?></td>
                             </tr>
                             <tr>
                                 <td width="150"><strong>Level User</strong></td>

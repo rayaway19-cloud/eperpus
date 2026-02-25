@@ -1,13 +1,14 @@
 <?php
 include_once "koneksi.php";
 ?>
+
 <div class="container-fluid">
 
                     <!-- Page Heading -->
                     <h1 class="h3 mb-2 text-gray-800">Kategori</h1>
                     <div class="row mb-3">
                         <div class="col-md-12">
-                            <a href="?page+kategori_tambah" class="btn btn-primary">Tambah Kategori</a>
+                            <a href="?page=kategori_tambah" class="btn btn-primary">Tambah Kategori</a>
                         </div>
                     </div>
                     <!-- DataTales Example -->
